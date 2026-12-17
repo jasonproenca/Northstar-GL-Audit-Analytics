@@ -1,0 +1,26 @@
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary Microsoft Office files
+~$*
+*.tmp
+*.temp
+
+# Temporary SQLite database files
+*-journal
+*-wal
+*-shm
+
+# Backup and log files
+*.bak
+*.log
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
