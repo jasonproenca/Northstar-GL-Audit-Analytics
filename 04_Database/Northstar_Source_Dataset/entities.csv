@@ -1,0 +1,4 @@
+entity_id,entity_name,entity_type,country,functional_currency
+E001,Northstar Holdings Inc.,Parent,United States,USD
+E002,Northstar Canada Ltd.,Subsidiary,Canada,CAD
+E003,Northstar Europe GmbH,Subsidiary,Germany,EUR

@@ -1,0 +1,13 @@
+cost_center_id,cost_center_name,department,entity_id
+CC100,Executive,Corporate,E001
+CC110,Finance,Corporate,E001
+CC120,Human Resources,Corporate,E001
+CC200,Sales,Commercial,E001
+CC210,Marketing,Commercial,E001
+CC300,Operations,Operations,E001
+CC310,Information Technology,Operations,E001
+CC400,Research and Development,Operations,E001
+CC510,Canada Sales,Commercial,E002
+CC520,Canada Operations,Operations,E002
+CC610,Europe Sales,Commercial,E003
+CC620,Europe Operations,Operations,E003

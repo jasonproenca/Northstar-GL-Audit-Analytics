@@ -1,0 +1,31 @@
+user_id,user_name,job_role,home_entity_id,is_admin
+U001,User 01,Controller,E002,1
+U002,User 02,Controller,E003,1
+U003,User 03,Controller,E001,1
+U004,User 04,AP Specialist,E002,1
+U005,User 05,AP Specialist,E003,0
+U006,User 06,AP Specialist,E001,0
+U007,User 07,AP Specialist,E002,0
+U008,User 08,AP Specialist,E003,0
+U009,User 09,AP Specialist,E001,0
+U010,User 10,AP Specialist,E002,0
+U011,User 11,AR Specialist,E003,0
+U012,User 12,AR Specialist,E001,0
+U013,User 13,AR Specialist,E002,0
+U014,User 14,AR Specialist,E003,0
+U015,User 15,AR Specialist,E001,0
+U016,User 16,AR Specialist,E002,0
+U017,User 17,Accountant,E003,0
+U018,User 18,Accountant,E001,0
+U019,User 19,Accountant,E002,0
+U020,User 20,Accountant,E003,0
+U021,User 21,Accountant,E001,0
+U022,User 22,Accountant,E002,0
+U023,User 23,Accountant,E003,0
+U024,User 24,Accountant,E001,0
+U025,User 25,Accountant,E002,0
+U026,User 26,Operations Manager,E003,0
+U027,User 27,Operations Manager,E001,0
+U028,User 28,Operations Manager,E002,0
+U029,User 29,Operations Manager,E003,0
+U030,User 30,Operations Manager,E001,0

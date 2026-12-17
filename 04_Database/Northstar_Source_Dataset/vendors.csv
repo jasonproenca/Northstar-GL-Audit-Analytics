@@ -1,0 +1,301 @@
+vendor_id,vendor_name,vendor_category,country_code
+V0001,Vendor 001,Facilities,CA
+V0002,Vendor 002,Professional Services,DE
+V0003,Vendor 003,Travel,US
+V0004,Vendor 004,Materials,CA
+V0005,Vendor 005,Technology,DE
+V0006,Vendor 006,Facilities,US
+V0007,Vendor 007,Professional Services,CA
+V0008,Vendor 008,Travel,DE
+V0009,Vendor 009,Materials,US
+V0010,Vendor 010,Technology,CA
+V0011,Vendor 011,Facilities,DE
+V0012,Vendor 012,Professional Services,US
+V0013,Vendor 013,Travel,CA
+V0014,Vendor 014,Materials,DE
+V0015,Vendor 015,Technology,US
+V0016,Vendor 016,Facilities,CA
+V0017,Vendor 017,Professional Services,DE
+V0018,Vendor 018,Travel,US
+V0019,Vendor 019,Materials,CA
+V0020,Vendor 020,Technology,DE
+V0021,Vendor 021,Facilities,US
+V0022,Vendor 022,Professional Services,CA
+V0023,Vendor 023,Travel,DE
+V0024,Vendor 024,Materials,US
+V0025,Vendor 025,Technology,CA
+V0026,Vendor 026,Facilities,DE
+V0027,Vendor 027,Professional Services,US
+V0028,Vendor 028,Travel,CA
+V0029,Vendor 029,Materials,DE
+V0030,Vendor 030,Technology,US
+V0031,Vendor 031,Facilities,CA
+V0032,Vendor 032,Professional Services,DE
+V0033,Vendor 033,Travel,US
+V0034,Vendor 034,Materials,CA
+V0035,Vendor 035,Technology,DE
+V0036,Vendor 036,Facilities,US
+V0037,Vendor 037,Professional Services,CA
+V0038,Vendor 038,Travel,DE
+V0039,Vendor 039,Materials,US
+V0040,Vendor 040,Technology,CA
+V0041,Vendor 041,Facilities,DE
+V0042,Vendor 042,Professional Services,US
+V0043,Vendor 043,Travel,CA
+V0044,Vendor 044,Materials,DE
+V0045,Vendor 045,Technology,US
+V0046,Vendor 046,Facilities,CA
+V0047,Vendor 047,Professional Services,DE
+V0048,Vendor 048,Travel,US
+V0049,Vendor 049,Materials,CA
+V0050,Vendor 050,Technology,DE
+V0051,Vendor 051,Facilities,US
+V0052,Vendor 052,Professional Services,CA
+V0053,Vendor 053,Travel,DE
+V0054,Vendor 054,Materials,US
+V0055,Vendor 055,Technology,CA
+V0056,Vendor 056,Facilities,DE
+V0057,Vendor 057,Professional Services,US
+V0058,Vendor 058,Travel,CA
+V0059,Vendor 059,Materials,DE
+V0060,Vendor 060,Technology,US
+V0061,Vendor 061,Facilities,CA
+V0062,Vendor 062,Professional Services,DE
+V0063,Vendor 063,Travel,US
+V0064,Vendor 064,Materials,CA
+V0065,Vendor 065,Technology,DE
+V0066,Vendor 066,Facilities,US
+V0067,Vendor 067,Professional Services,CA
+V0068,Vendor 068,Travel,DE
+V0069,Vendor 069,Materials,US
+V0070,Vendor 070,Technology,CA
+V0071,Vendor 071,Facilities,DE
+V0072,Vendor 072,Professional Services,US
+V0073,Vendor 073,Travel,CA
+V0074,Vendor 074,Materials,DE
+V0075,Vendor 075,Technology,US
+V0076,Vendor 076,Facilities,CA
+V0077,Vendor 077,Professional Services,DE
+V0078,Vendor 078,Travel,US
+V0079,Vendor 079,Materials,CA
+V0080,Vendor 080,Technology,DE
+V0081,Vendor 081,Facilities,US
+V0082,Vendor 082,Professional Services,CA
+V0083,Vendor 083,Travel,DE
+V0084,Vendor 084,Materials,US
+V0085,Vendor 085,Technology,CA
+V0086,Vendor 086,Facilities,DE
+V0087,Vendor 087,Professional Services,US
+V0088,Vendor 088,Travel,CA
+V0089,Vendor 089,Materials,DE
+V0090,Vendor 090,Technology,US
+V0091,Vendor 091,Facilities,CA
+V0092,Vendor 092,Professional Services,DE
+V0093,Vendor 093,Travel,US
+V0094,Vendor 094,Materials,CA
+V0095,Vendor 095,Technology,DE
+V0096,Vendor 096,Facilities,US
+V0097,Vendor 097,Professional Services,CA
+V0098,Vendor 098,Travel,DE
+V0099,Vendor 099,Materials,US
+V0100,Vendor 100,Technology,CA
+V0101,Vendor 101,Facilities,DE
+V0102,Vendor 102,Professional Services,US
+V0103,Vendor 103,Travel,CA
+V0104,Vendor 104,Materials,DE
+V0105,Vendor 105,Technology,US
+V0106,Vendor 106,Facilities,CA
+V0107,Vendor 107,Professional Services,DE
+V0108,Vendor 108,Travel,US
+V0109,Vendor 109,Materials,CA
+V0110,Vendor 110,Technology,DE
+V0111,Vendor 111,Facilities,US
+V0112,Vendor 112,Professional Services,CA
+V0113,Vendor 113,Travel,DE
+V0114,Vendor 114,Materials,US
+V0115,Vendor 115,Technology,CA
+V0116,Vendor 116,Facilities,DE
+V0117,Vendor 117,Professional Services,US
+V0118,Vendor 118,Travel,CA
+V0119,Vendor 119,Materials,DE
+V0120,Vendor 120,Technology,US
+V0121,Vendor 121,Facilities,CA
+V0122,Vendor 122,Professional Services,DE
+V0123,Vendor 123,Travel,US
+V0124,Vendor 124,Materials,CA
+V0125,Vendor 125,Technology,DE
+V0126,Vendor 126,Facilities,US
+V0127,Vendor 127,Professional Services,CA
+V0128,Vendor 128,Travel,DE
+V0129,Vendor 129,Materials,US
+V0130,Vendor 130,Technology,CA
+V0131,Vendor 131,Facilities,DE
+V0132,Vendor 132,Professional Services,US
+V0133,Vendor 133,Travel,CA
+V0134,Vendor 134,Materials,DE
+V0135,Vendor 135,Technology,US
+V0136,Vendor 136,Facilities,CA
+V0137,Vendor 137,Professional Services,DE
+V0138,Vendor 138,Travel,US
+V0139,Vendor 139,Materials,CA
+V0140,Vendor 140,Technology,DE
+V0141,Vendor 141,Facilities,US
+V0142,Vendor 142,Professional Services,CA
+V0143,Vendor 143,Travel,DE
+V0144,Vendor 144,Materials,US
+V0145,Vendor 145,Technology,CA
+V0146,Vendor 146,Facilities,DE
+V0147,Vendor 147,Professional Services,US
+V0148,Vendor 148,Travel,CA
+V0149,Vendor 149,Materials,DE
+V0150,Vendor 150,Technology,US
+V0151,Vendor 151,Facilities,CA
+V0152,Vendor 152,Professional Services,DE
+V0153,Vendor 153,Travel,US
+V0154,Vendor 154,Materials,CA
+V0155,Vendor 155,Technology,DE
+V0156,Vendor 156,Facilities,US
+V0157,Vendor 157,Professional Services,CA
+V0158,Vendor 158,Travel,DE
+V0159,Vendor 159,Materials,US
+V0160,Vendor 160,Technology,CA
+V0161,Vendor 161,Facilities,DE
+V0162,Vendor 162,Professional Services,US
+V0163,Vendor 163,Travel,CA
+V0164,Vendor 164,Materials,DE
+V0165,Vendor 165,Technology,US
+V0166,Vendor 166,Facilities,CA
+V0167,Vendor 167,Professional Services,DE
+V0168,Vendor 168,Travel,US
+V0169,Vendor 169,Materials,CA
+V0170,Vendor 170,Technology,DE
+V0171,Vendor 171,Facilities,US
+V0172,Vendor 172,Professional Services,CA
+V0173,Vendor 173,Travel,DE
+V0174,Vendor 174,Materials,US
+V0175,Vendor 175,Technology,CA
+V0176,Vendor 176,Facilities,DE
+V0177,Vendor 177,Professional Services,US
+V0178,Vendor 178,Travel,CA
+V0179,Vendor 179,Materials,DE
+V0180,Vendor 180,Technology,US
+V0181,Vendor 181,Facilities,CA
+V0182,Vendor 182,Professional Services,DE
+V0183,Vendor 183,Travel,US
+V0184,Vendor 184,Materials,CA
+V0185,Vendor 185,Technology,DE
+V0186,Vendor 186,Facilities,US
+V0187,Vendor 187,Professional Services,CA
+V0188,Vendor 188,Travel,DE
+V0189,Vendor 189,Materials,US
+V0190,Vendor 190,Technology,CA
+V0191,Vendor 191,Facilities,DE
+V0192,Vendor 192,Professional Services,US
+V0193,Vendor 193,Travel,CA
+V0194,Vendor 194,Materials,DE
+V0195,Vendor 195,Technology,US
+V0196,Vendor 196,Facilities,CA
+V0197,Vendor 197,Professional Services,DE
+V0198,Vendor 198,Travel,US
+V0199,Vendor 199,Materials,CA
+V0200,Vendor 200,Technology,DE
+V0201,Vendor 201,Facilities,US
+V0202,Vendor 202,Professional Services,CA
+V0203,Vendor 203,Travel,DE
+V0204,Vendor 204,Materials,US
+V0205,Vendor 205,Technology,CA
+V0206,Vendor 206,Facilities,DE
+V0207,Vendor 207,Professional Services,US
+V0208,Vendor 208,Travel,CA
+V0209,Vendor 209,Materials,DE
+V0210,Vendor 210,Technology,US
+V0211,Vendor 211,Facilities,CA
+V0212,Vendor 212,Professional Services,DE
+V0213,Vendor 213,Travel,US
+V0214,Vendor 214,Materials,CA
+V0215,Vendor 215,Technology,DE
+V0216,Vendor 216,Facilities,US
+V0217,Vendor 217,Professional Services,CA
+V0218,Vendor 218,Travel,DE
+V0219,Vendor 219,Materials,US
+V0220,Vendor 220,Technology,CA
+V0221,Vendor 221,Facilities,DE
+V0222,Vendor 222,Professional Services,US
+V0223,Vendor 223,Travel,CA
+V0224,Vendor 224,Materials,DE
+V0225,Vendor 225,Technology,US
+V0226,Vendor 226,Facilities,CA
+V0227,Vendor 227,Professional Services,DE
+V0228,Vendor 228,Travel,US
+V0229,Vendor 229,Materials,CA
+V0230,Vendor 230,Technology,DE
+V0231,Vendor 231,Facilities,US
+V0232,Vendor 232,Professional Services,CA
+V0233,Vendor 233,Travel,DE
+V0234,Vendor 234,Materials,US
+V0235,Vendor 235,Technology,CA
+V0236,Vendor 236,Facilities,DE
+V0237,Vendor 237,Professional Services,US
+V0238,Vendor 238,Travel,CA
+V0239,Vendor 239,Materials,DE
+V0240,Vendor 240,Technology,US
+V0241,Vendor 241,Facilities,CA
+V0242,Vendor 242,Professional Services,DE
+V0243,Vendor 243,Travel,US
+V0244,Vendor 244,Materials,CA
+V0245,Vendor 245,Technology,DE
+V0246,Vendor 246,Facilities,US
+V0247,Vendor 247,Professional Services,CA
+V0248,Vendor 248,Travel,DE
+V0249,Vendor 249,Materials,US
+V0250,Vendor 250,Technology,CA
+V0251,Vendor 251,Facilities,DE
+V0252,Vendor 252,Professional Services,US
+V0253,Vendor 253,Travel,CA
+V0254,Vendor 254,Materials,DE
+V0255,Vendor 255,Technology,US
+V0256,Vendor 256,Facilities,CA
+V0257,Vendor 257,Professional Services,DE
+V0258,Vendor 258,Travel,US
+V0259,Vendor 259,Materials,CA
+V0260,Vendor 260,Technology,DE
+V0261,Vendor 261,Facilities,US
+V0262,Vendor 262,Professional Services,CA
+V0263,Vendor 263,Travel,DE
+V0264,Vendor 264,Materials,US
+V0265,Vendor 265,Technology,CA
+V0266,Vendor 266,Facilities,DE
+V0267,Vendor 267,Professional Services,US
+V0268,Vendor 268,Travel,CA
+V0269,Vendor 269,Materials,DE
+V0270,Vendor 270,Technology,US
+V0271,Vendor 271,Facilities,CA
+V0272,Vendor 272,Professional Services,DE
+V0273,Vendor 273,Travel,US
+V0274,Vendor 274,Materials,CA
+V0275,Vendor 275,Technology,DE
+V0276,Vendor 276,Facilities,US
+V0277,Vendor 277,Professional Services,CA
+V0278,Vendor 278,Travel,DE
+V0279,Vendor 279,Materials,US
+V0280,Vendor 280,Technology,CA
+V0281,Vendor 281,Facilities,DE
+V0282,Vendor 282,Professional Services,US
+V0283,Vendor 283,Travel,CA
+V0284,Vendor 284,Materials,DE
+V0285,Vendor 285,Technology,US
+V0286,Vendor 286,Facilities,CA
+V0287,Vendor 287,Professional Services,DE
+V0288,Vendor 288,Travel,US
+V0289,Vendor 289,Materials,CA
+V0290,Vendor 290,Technology,DE
+V0291,Vendor 291,Facilities,US
+V0292,Vendor 292,Professional Services,CA
+V0293,Vendor 293,Travel,DE
+V0294,Vendor 294,Materials,US
+V0295,Vendor 295,Technology,CA
+V0296,Vendor 296,Facilities,DE
+V0297,Vendor 297,Professional Services,US
+V0298,Vendor 298,Travel,CA
+V0299,Vendor 299,Materials,DE
+V0300,Vendor 300,Technology,US

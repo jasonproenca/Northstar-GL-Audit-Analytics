@@ -1,0 +1,31 @@
+account_number,account_name,account_type,account_group,normal_balance
+1000,Cash and Cash Equivalents,Asset,Current Asset,Debit
+1100,Accounts Receivable,Asset,Current Asset,Debit
+1200,Inventory,Asset,Current Asset,Debit
+1300,Prepaid Expenses,Asset,Current Asset,Debit
+1500,Property Plant and Equipment,Asset,Non-current Asset,Debit
+1590,Accumulated Depreciation,Asset,Contra Asset,Credit
+2000,Accounts Payable,Liability,Current Liability,Credit
+2100,Accrued Expenses,Liability,Current Liability,Credit
+2200,Payroll Liabilities,Liability,Current Liability,Credit
+2300,Sales Tax Payable,Liability,Current Liability,Credit
+2400,Deferred Revenue,Liability,Current Liability,Credit
+2500,Intercompany Payable,Liability,Current Liability,Credit
+3000,Common Stock,Equity,Equity,Credit
+3100,Retained Earnings,Equity,Equity,Credit
+4000,Product Revenue,Revenue,Operating Revenue,Credit
+4100,Service Revenue,Revenue,Operating Revenue,Credit
+4200,Sales Returns and Allowances,Revenue,Contra Revenue,Debit
+5000,Cost of Goods Sold,Expense,Cost of Revenue,Debit
+5100,Salaries and Wages,Expense,Operating Expense,Debit
+5200,Rent Expense,Expense,Operating Expense,Debit
+5300,Software and IT Expense,Expense,Operating Expense,Debit
+5400,Travel and Entertainment,Expense,Operating Expense,Debit
+5500,Marketing Expense,Expense,Operating Expense,Debit
+5600,Professional Fees,Expense,Operating Expense,Debit
+5700,Depreciation Expense,Expense,Operating Expense,Debit
+5800,Utilities Expense,Expense,Operating Expense,Debit
+5900,Foreign Exchange Gain or Loss,Other Income/Expense,Other Income/Expense,Debit
+6000,Interest Expense,Expense,Other Expense,Debit
+6100,Income Tax Expense,Expense,Tax Expense,Debit
+7000,Intercompany Receivable,Asset,Current Asset,Debit

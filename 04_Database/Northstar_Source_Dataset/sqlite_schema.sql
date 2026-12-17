@@ -1,0 +1,15 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE entities(entity_id TEXT PRIMARY KEY,entity_name TEXT NOT NULL,entity_type TEXT NOT NULL,country TEXT NOT NULL,functional_currency TEXT NOT NULL);
+CREATE TABLE chart_of_accounts(account_number TEXT PRIMARY KEY,account_name TEXT NOT NULL,account_type TEXT NOT NULL,account_group TEXT NOT NULL,normal_balance TEXT NOT NULL);
+CREATE TABLE cost_centers(cost_center_id TEXT PRIMARY KEY,cost_center_name TEXT NOT NULL,department TEXT NOT NULL,entity_id TEXT NOT NULL REFERENCES entities(entity_id));
+CREATE TABLE users(user_id TEXT PRIMARY KEY,user_name TEXT NOT NULL,job_role TEXT NOT NULL,home_entity_id TEXT REFERENCES entities(entity_id),is_admin INTEGER NOT NULL);
+CREATE TABLE vendors(vendor_id TEXT PRIMARY KEY,vendor_name TEXT NOT NULL,vendor_category TEXT NOT NULL,country_code TEXT NOT NULL);
+CREATE TABLE customers(customer_id TEXT PRIMARY KEY,customer_name TEXT NOT NULL,country_code TEXT NOT NULL,customer_segment TEXT NOT NULL);
+CREATE TABLE fiscal_calendar(calendar_date TEXT PRIMARY KEY,fiscal_year INTEGER NOT NULL,fiscal_quarter INTEGER NOT NULL,fiscal_month INTEGER NOT NULL,month_name TEXT NOT NULL,day_of_week TEXT NOT NULL,is_weekend INTEGER NOT NULL,is_holiday INTEGER NOT NULL,holiday_name TEXT);
+CREATE TABLE budgets(budget_id TEXT PRIMARY KEY,entity_id TEXT NOT NULL REFERENCES entities(entity_id),cost_center_id TEXT NOT NULL REFERENCES cost_centers(cost_center_id),account_number TEXT NOT NULL REFERENCES chart_of_accounts(account_number),fiscal_year INTEGER NOT NULL,fiscal_month INTEGER NOT NULL,budget_amount_usd REAL NOT NULL,reporting_currency TEXT NOT NULL);
+CREATE TABLE journal_entries(journal_id TEXT PRIMARY KEY,entity_id TEXT NOT NULL REFERENCES entities(entity_id),posting_date TEXT NOT NULL,document_date TEXT NOT NULL,fiscal_year INTEGER NOT NULL,fiscal_period INTEGER NOT NULL,journal_type TEXT NOT NULL,description TEXT NOT NULL,source_system TEXT NOT NULL,reference_number TEXT NOT NULL,preparer_id TEXT NOT NULL REFERENCES users(user_id),approver_id TEXT NOT NULL REFERENCES users(user_id),is_manual INTEGER NOT NULL,status TEXT NOT NULL,transaction_currency TEXT NOT NULL,approval_threshold REAL NOT NULL);
+CREATE TABLE journal_lines(journal_id TEXT NOT NULL REFERENCES journal_entries(journal_id),line_number INTEGER NOT NULL,account_number TEXT NOT NULL REFERENCES chart_of_accounts(account_number),cost_center_id TEXT NOT NULL REFERENCES cost_centers(cost_center_id),vendor_id TEXT REFERENCES vendors(vendor_id),customer_id TEXT REFERENCES customers(customer_id),debit_amount REAL NOT NULL,credit_amount REAL NOT NULL,line_currency TEXT NOT NULL,exchange_rate_to_usd REAL NOT NULL,line_reference TEXT NOT NULL,PRIMARY KEY(journal_id,line_number),CHECK(debit_amount>=0 AND credit_amount>=0),CHECK(NOT(debit_amount>0 AND credit_amount>0)));
+CREATE INDEX idx_je_date ON journal_entries(posting_date);
+CREATE INDEX idx_je_entity ON journal_entries(entity_id);
+CREATE INDEX idx_je_ref ON journal_entries(reference_number);
+CREATE INDEX idx_jl_account ON journal_lines(account_number);

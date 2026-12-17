@@ -1,0 +1,13 @@
+file_name,description,row_count
+entities.csv,Fictional parent and subsidiary legal entities,3
+chart_of_accounts.csv,GL account master and financial statement classifications,30
+cost_centers.csv,Department and cost center master data,12
+users.csv,"Fictional ERP users, roles, and home entities",30
+vendors.csv,Fictional vendor master,300
+customers.csv,Fictional customer master,400
+fiscal_calendar.csv,Daily FY2025 calendar with weekends and selected holidays,365
+budgets.csv,"Illustrative monthly budget by entity, cost center, and account",1872
+journal_entries.csv,One header row per posted journal entry,25000
+journal_lines.csv,Three debit/credit detail lines per journal entry,75000
+staging_journal_lines.csv,Unposted draft entries containing five deliberately unbalanced examples,10
+anomaly_validation_key.csv,Optional answer key for selected seeded anomaly examples,257
